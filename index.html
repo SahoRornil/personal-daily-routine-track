@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Dashboard</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="dashboard-container">
+        <!-- Left Panel -->
+        <aside class="side-panel">
+            <!-- Notes Widget -->
+            <div class="widget notes-widget">
+                <div class="notes-header">
+                    <select id="notes-select" aria-label="Select Note">
+                        <!-- Options generated dynamically -->
+                    </select>
+                    <button id="add-note-btn" title="Add Note">+</button>
+                    <button id="delete-note-btn" title="Delete Note">-</button>
+                </div>
+                <textarea id="note-content" placeholder="Type your notes here..."></textarea>
+            </div>
+            
+            <!-- Weather Widget -->
+            <div class="widget weather-widget" id="weather-widget">
+                <div class="weather-current">
+                    <div id="weather-icon" class="weather-icon">--</div>
+                    <div class="weather-info">
+                        <h2 id="current-temp">--°C</h2>
+                        <p id="weather-desc">Loading...</p>
+                        <p id="precip-prob">Precipitation: --%</p>
+                    </div>
+                </div>
+                <div class="weather-forecast" id="weather-forecast">
+                    <!-- Forecast items dynamically added -->
+                </div>
+            </div>
+        </aside>
+
+        <!-- Right Panel (Main Content) -->
+        <main class="main-content">
+            <header class="calendar-header">
+                <button id="prev-month">&lt;</button>
+                <h1 id="current-month-display">January 2026</h1>
+                <button id="next-month">&gt;</button>
+                <button id="today-btn">Today</button>
+            </header>
+            
+            <div class="calendar-grid-header">
+                <div>Sun</div><div>Mon</div><div>Tue</div><div>Wed</div><div>Thu</div><div>Fri</div><div>Sat</div>
+            </div>
+            <div class="calendar-grid" id="calendar-grid">
+                <!-- Cells generated dynamically -->
+            </div>
+        </main>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
